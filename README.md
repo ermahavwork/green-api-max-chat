@@ -18,7 +18,7 @@
 
 ## Быстрый запуск
 
-Нужен Node.js 22.12+ или 24 LTS и npm.
+Нужен Node.js 22.12+ или 24 LTS и npm. Зависимости последних версий.
 
 ```bash
 git clone https://github.com/ermahavwork/green-api-max-chat.git
