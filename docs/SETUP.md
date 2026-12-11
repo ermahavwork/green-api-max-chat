@@ -2,7 +2,7 @@
 
 ## 1. Запуск
 
-Установите Node.js 22.12+ или 24 LTS с npm. Затем:
+Установите Node.js 26 LTS (минимум 22.12) с npm. Затем:
 
 ```bash
 git clone https://github.com/ermahavwork/green-api-max-chat.git

@@ -9,7 +9,7 @@
 <!-- langs:start -->
 ## Языки и фреймворки
 
-TypeScript 7 · Node 24 · Playwright · React 19 · Vite 8
+TypeScript 7 · Node 26 · Playwright · React 19 · Vite 8
 
 Версии языков и библиотек — [VERSIONS.md](VERSIONS.md) (обновляется автоматически).
 <!-- langs:end -->
@@ -26,7 +26,7 @@ TypeScript 7 · Node 24 · Playwright · React 19 · Vite 8
 
 ## Быстрый запуск
 
-Нужен Node.js 22.12+ или 24 LTS и npm. Зависимости последних версий.
+Нужен Node.js 26 LTS (минимум 22.12) и npm. Зависимости последних версий.
 
 ```bash
 git clone https://github.com/ermahavwork/green-api-max-chat.git
