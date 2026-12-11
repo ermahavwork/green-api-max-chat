@@ -4,13 +4,13 @@
 > Дата: 2026-12-11. Версия — установленная (venv, node_modules), иначе зафиксированная (uv.lock,
 > package-lock.json, go.mod), иначе указанная в манифесте.
 
-**Языки и фреймворки:** TypeScript 7 · Node 24 · Playwright · React 19 · Vite 8
+**Языки и фреймворки:** TypeScript 7 · Node 26 · Playwright · React 19 · Vite 8
 
 ## Рантаймы
 
 | Где | Что | Версия | Источник |
 |---|---|---|---|
-| `.github/workflows/pages.yml` | node-version | 24 | CI |
+| `.github/workflows/pages.yml` | node-version | 26 | CI |
 
 ## Библиотеки верхнего уровня
 
