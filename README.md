@@ -6,6 +6,14 @@
 
 ![Чат на широком экране](docs/screenshots/chat-desktop.png)
 
+<!-- langs:start -->
+## Языки и фреймворки
+
+TypeScript 7 · Node 24 · Playwright · React 19 · Vite 8
+
+Версии языков и библиотек — [VERSIONS.md](VERSIONS.md) (обновляется автоматически).
+<!-- langs:end -->
+
 ## Возможности
 
 - Вход с `idInstance`, `apiTokenInstance` и API URL из кабинета GREEN-API; проверка авторизации MAX.
